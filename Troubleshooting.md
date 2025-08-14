@@ -10,3 +10,5 @@
   - Some destructive operations require `/orbis confirm` within ~30s.
 - What regions am I in?
   - Use `/orbis where` to see your world id and all regions at your position.
+
+If you believe there's a bug, create an [issue](https://github.com/EmpireWar/Orbis/issues/new/choose).
