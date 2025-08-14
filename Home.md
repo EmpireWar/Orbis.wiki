@@ -3,7 +3,7 @@
 Modern region protection plugin for Minecraft: Java Edition.
 
 - Platforms: Paper, Fabric, NeoForge, Sponge
-- Target MC version: 1.21.4
+- Target MC version: 1.21.4-1.21.8
 - No external runtime dependencies
 
 ### Important:
