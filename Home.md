@@ -18,8 +18,7 @@ Quick links:
 - Discord: https://discord.gg/fh62mxU
 
 Contents:
-- [[Permissions]]
-- [[Commands]]
+- [[Commands & Permissions]]
 - [[Flags]]
 - [[Tutorial: Creating a Region]]
 - [[API]]
