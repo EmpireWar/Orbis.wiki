@@ -1,4 +1,27 @@
-Welcome to the Orbis wiki!
+File: Home.md
+# Orbis
 
-### Available pages
-* [Commands & Permissions]()
+Modern region protection plugin for Minecraft: Java Edition.
+
+- Platforms: Paper, Fabric, NeoForge, Sponge
+- Target MC version: 1.21.4
+- No external runtime dependencies
+
+Important:
+- Orbis is in early development. Please report issues on GitHub.
+- Not compatible with Spigot; use Paper for Bukkit-like servers.
+
+Quick links:
+- Javadocs: https://repo.empirewar.org/javadoc/snapshots/org/empirewar/orbis/common/latest
+- Releases: https://repo.empirewar.org/releases
+- Snapshots: https://nightly.link/EmpireWar/Orbis/workflows/publish/main/Artifacts.zip
+- Discord: https://discord.gg/fh62mxU
+
+Contents:
+- [[Permissions]]
+- [[Commands]]
+- [[Flags]]
+- [[Tutorial: Creating a Region]]
+- [[API]]
+- [[Migration from WorldGuard]]
+- [[Troubleshooting]]
