@@ -35,8 +35,14 @@ Supported area types: cuboid, polygon, polyhedral, sphere.
     - `--ignore-selection`: ignore selection; uses default cuboid unless `[area_type]` is provided.
     - Selection type must match `[area_type]` if both are used.
 - Set Area From Selection
-  - `/rg setarea <region>`
+  - `/rg area set <region>`
   - Replaces the region's area with your active selection (must match region's area type).
+- Select Area
+  - `/rg area select|sel <region>`
+  - Replaces your active selection with the area a region spans.
+- Set Radius Of Spherical Area
+  - `/rg area radius <region> <radius>`
+  - Sets the radius of a spherical area of a region.
 - Remove/Delete (destructive; requires `/orbis confirm`)
   - `/rg remove <region>` or `/rg delete <region>`
   - Removes a region from all worlds and registries.
