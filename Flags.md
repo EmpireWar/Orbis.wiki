@@ -12,7 +12,7 @@ Key format follows Mojang Keys (e.g., `minecraft:zombie`). In-game suggestions w
 | can_place                    | boolean         | true        | Whether players can place blocks.                                                           |
 | can_pvp                      | boolean         | true        | Whether players can attack each other.                                                      |
 | can_take_mob_damage_sources  | boolean         | true        | Whether players can take damage from mobs.                                                  |
-| damageable_entities          | list<Key>       | []          | Entity keys that can be attacked (e.g., `["minecraft:zombie","minecraft:husk"]`).          |
+| damageable_entities          | list<Key>       | []          | Entity keys that can be attacked (e.g., `["minecraft:zombie","minecraft:husk"]`).           |
 | can_destroy_item_frame       | boolean         | true        | Whether item frames can be destroyed.                                                       |
 | can_destroy_painting         | boolean         | true        | Whether paintings can be destroyed.                                                         |
 | can_destroy_vehicle          | boolean         | true        | Whether vehicles can be destroyed.                                                          |
@@ -21,8 +21,7 @@ Key format follows Mojang Keys (e.g., `minecraft:zombie`). In-game suggestions w
 | can_pickup_item              | boolean         | true        | Whether players can pick up items.                                                          |
 | block_inventory_access       | boolean         | true        | Whether players can access block inventories (e.g., barrels).                               |
 | trigger_redstone             | boolean         | true        | Whether players can trigger redstone.                                                       |
-| activate_pistons             | boolean         | true        | Whether pistons can push and pull when activated (also prevents blocks being pushed from/into outside the region)
-|
+| activate_pistons             | boolean         | true        | Whether pistons can push and pull when activated (also prevents blocks being pushed         |
 | coral_decay                  | boolean         | true        | Whether coral should bleach naturally.                                                      |
 | leaf_decay                   | boolean         | true        | Whether leaves should decay naturally.                                                      |
 | growable_blocks              | list<Key>       | []          | Block keys that can grow with age (e.g., wheat, sugarcane).                                 |
