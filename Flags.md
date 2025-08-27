@@ -21,6 +21,8 @@ Key format follows Mojang Keys (e.g., `minecraft:zombie`). In-game suggestions w
 | can_pickup_item              | boolean         | true        | Whether players can pick up items.                                                          |
 | block_inventory_access       | boolean         | true        | Whether players can access block inventories (e.g., barrels).                               |
 | trigger_redstone             | boolean         | true        | Whether players can trigger redstone.                                                       |
+| activate_pistons             | boolean         | true        | Whether pistons can push and pull when activated (also prevents blocks being pushed from/into outside the region)
+|
 | coral_decay                  | boolean         | true        | Whether coral should bleach naturally.                                                      |
 | leaf_decay                   | boolean         | true        | Whether leaves should decay naturally.                                                      |
 | growable_blocks              | list<Key>       | []          | Block keys that can grow with age (e.g., wheat, sugarcane).                                 |
