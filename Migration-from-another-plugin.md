@@ -1,4 +1,8 @@
-# Migration from WorldGuard
+This page details how you can migrate from certain plugins.
+
+Don't see support for the plugin you want to migrate from? [Open an issue.](https://github.com/EmpireWar/Orbis/issues/new/choose)
+
+## Migration from WorldGuard
 
 Orbis includes a migration tool when running alongside WorldGuard.
 
