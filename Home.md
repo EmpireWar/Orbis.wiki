@@ -21,5 +21,5 @@ Modern region protection plugin for Minecraft: Java Edition.
 - [[Flags]]
 - [[Tutorial: Creating a Region]]
 - [[API]]
-- [[Migration from WorldGuard]]
+- [[Migration from another plugin]]
 - [[Troubleshooting]]
