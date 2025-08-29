@@ -14,11 +14,14 @@ Orbis includes a migration tool when running alongside WorldGuard.
 - Run `/orbis migrate worldguard` to migrate WorldGuard regions to Orbis (as best as possible).
 
 Key differences:
-- Not “protected by default.” Add the flags you want.
-- No `passthrough` flag (concept does not exist).
-- Flags affect all “members” by default.
-- More granular flags (e.g., `damageable_entities` instead of broad “damage-animals”).
-- Uses a custom wand (not WorldEdit's).
-- Global regions: one per world and one for all worlds.
-- Default region priority is 2; world-global is 1; all-worlds global is 0.
-- WorldGuard API is not supported; use Orbis' API.
+- Regions are not "protected by default". Instead, you need to add what flags you want to a region to make it protected.
+- The "`passthrough`" flag: There isn't one, due to the above.
+- Flags affect all "members" by default.
+- Orbis tries to avoid making flags that don't let you (the user) fine-tune them. 
+For example, the `damage-animals` on WorldGuard is instead `damageable_entities` on Orbis. 
+It is a list of entity "keys" e.g. `["minecraft:zombie", "minecraft:husk"]`. 
+Meaning, you can pick *only the entities you want to allow to take damage*. This will also work with modded entities.
+- WorldEdit: Orbis does not use WorldEdit's wand. Instead, it has a custom wand.
+- `__global__` region: In Orbis, there is a global region per world and a global region for all worlds.
+- Region priorities: By default, a region has a priority of 2. A world's global region has a priority of 1. The global region encompassing all worlds has a priority of 0.
+- Plugins that use WorldGuard's API: Orbis does not support WorldGuard's API. Plugin developers will have to add support for Orbis' API.
