@@ -2,11 +2,16 @@ This page details how you can migrate from certain plugins.
 
 Don't see support for the plugin you want to migrate from? [Open an issue.](https://github.com/EmpireWar/Orbis/issues/new/choose)
 
+> [!CAUTION]
+> The migration system is nowhere near perfect.
+> It is highly likely you will experience some form of data loss.
+> If there is a bug, e.g. a flag that is not migrated properly, then open an issue.
+
 ## Migration from WorldGuard
 
 Orbis includes a migration tool when running alongside WorldGuard.
 
-- Run `/orbis migrate` to migrate WorldGuard regions to Orbis (as best as possible).
+- Run `/orbis migrate worldguard` to migrate WorldGuard regions to Orbis (as best as possible).
 
 Key differences:
 - Not “protected by default.” Add the flags you want.
