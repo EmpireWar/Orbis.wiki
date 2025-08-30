@@ -16,7 +16,7 @@ Key format follows Mojang's key (identifier) format (e.g., `minecraft:zombie`).
 | can_place                   | boolean   | true    | Whether players can place blocks.                                                                                 |
 | can_pvp                     | boolean   | true    | Whether players can attack each other.                                                                            |
 | can_take_mob_damage_sources | boolean   | true    | Whether players can take damage from mobs.                                                                        |
-| damageable_entities         | list<Key> | []      | Entity keys that can be attacked (e.g., `["minecraft:zombie","minecraft:husk"]`).                                 |
+| damageable_entities         | array     | []      | Entity keys that can be attacked (e.g., `["minecraft:zombie","minecraft:husk"]`).                                 |
 | can_destroy_item_frame      | boolean   | true    | Whether item frames can be destroyed.                                                                             |
 | can_destroy_painting        | boolean   | true    | Whether paintings can be destroyed.                                                                               |
 | can_destroy_vehicle         | boolean   | true    | Whether vehicles can be destroyed.                                                                                |
@@ -28,7 +28,7 @@ Key format follows Mojang's key (identifier) format (e.g., `minecraft:zombie`).
 | activate_pistons            | boolean   | true    | Whether pistons can push and pull when activated (also prevents blocks being pushed from/into outside the region) |
 | coral_decay                 | boolean   | true    | Whether coral should bleach naturally.                                                                            |
 | leaf_decay                  | boolean   | true    | Whether leaves should decay naturally.                                                                            |
-| growable_blocks             | list<Key> | []      | Block keys that can grow with age (e.g., wheat, sugarcane).                                                       |
+| growable_blocks             | array     | []      | Block keys that can grow with age (e.g., wheat, sugarcane).                                                       |
 | block_trample               | boolean   | true    | Whether blocks like farmland can be trampled.                                                                     |
 | item_frame_rotate           | boolean   | true    | Whether item frames can be rotated.                                                                               |
 | item_frame_item_place       | boolean   | true    | Whether items can be placed into item frames.                                                                     |
