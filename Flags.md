@@ -42,8 +42,8 @@ Key format follows Mojang's key (identifier) format (e.g., `minecraft:zombie`).
 
 ## Examples
 
-- Allow breaking in a region:
-  - `/rg flag set spawn orbis:can_break true`
+- Prevent block breaking in a region:
+  - `/rg flag set spawn orbis:can_break false`
 - Permit damaging only zombies and husks:
   - `/rg flag set arena orbis:damageable_entities ["minecraft:zombie","minecraft:husk"]`
 - Custom entry/exit messages:
