@@ -4,6 +4,10 @@ Flags define rules within a region. Some flags accept complex values (lists, str
 
 Key format follows Mojang's key (identifier) format (e.g., `minecraft:zombie`).
 
+> [!NOTE]
+> The `time` flag only works on Paper.
+> This is because it is currently the only platform providing an API for per-player time.
+
 ## Default Flags
 
 | Key                         | Type      | Default | Description                                                                                                       |
