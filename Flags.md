@@ -2,7 +2,7 @@
 
 Flags define rules within a region. Some flags accept complex values (lists, strings, numbers). Flags can be "grouped" to apply to specific member groups.
 
-Key format follows Mojang Keys (e.g., `minecraft:zombie`). In-game suggestions will show registry keys for flags.
+Key format follows Mojang's key (identifier) format (e.g., `minecraft:zombie`).
 
 ## Default Flags
 
