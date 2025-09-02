@@ -25,3 +25,13 @@ Meaning, you can pick *only the entities you want to allow to take damage*. This
 - `__global__` region: In Orbis, there is a global region per world and a global region for all worlds.
 - Region priorities: By default, a region has a priority of 2. A world's global region has a priority of 1. The global region encompassing all worlds has a priority of 0.
 - Plugins that use WorldGuard's API: Orbis does not support WorldGuard's API. Plugin developers will have to add support for Orbis' API.
+
+## Migration from RPGRegions
+
+Orbis includes a migration tool when running alongside RPGRegions.
+
+> [!NOTE]
+> You must be using the default (built-in) RPGRegions integration.
+> Other RPGRegions integrations such as WorldGuard should use the Orbis migrator for that plugin instead and then set the RPGRegions integration to `Orbis`.
+
+- Run `/orbis migrate rpgregions` to migrate RPGRegions integration regions to Orbis.
