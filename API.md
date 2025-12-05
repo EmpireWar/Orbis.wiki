@@ -4,7 +4,7 @@ For plugin developers integrating with Orbis.
 
 ## Dependency
 
-Replace `PLATFORM` with `paper`, `fabric`, `neoforge`, or `sponge`. For the common API, use `common`. Replace `VERSION` accordingly, with the same version as the latest release (e.g. `1.0.0`).
+Replace `PLATFORM` with `paper`, `fabric`, `neoforge`, or `sponge`. For the common API, use `common` without `-api` prefix. Replace `VERSION` accordingly, with the same version as the latest release (e.g. `1.0.0`).
 
 Gradle Kotlin DSL:
 ```kts
